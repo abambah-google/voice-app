@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Live Voice Assistant",
+  "description": "A real-time conversational AI agent using Gemini Live API with PII protection protocols.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
